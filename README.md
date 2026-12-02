@@ -1,2 +1,18 @@
 # SUREX Digital Agency
-15-page static responsive agency website. Build with `python3 build.py`. The deployable output is in `dist/`. Original SVG logo is in `dist/assets/logo.svg`. No dependencies. Project brief form downloads a local file; configure verified agency contact details before enabling actual submissions. Portfolio concepts are explicitly fictional.
+React + Vite website with 15 route-specific pages, responsive layout, original SVG brand mark, and project brief download.
+
+## Run locally
+```sh
+npm install
+npm run dev
+```
+
+## Production
+```sh
+npm run build
+npm run preview
+```
+
+Deploy on Vercel with the Vite framework preset. The included vercel.json sets build command, output directory, and direct-route rewrites. No environment variables required.
+
+The inquiry form downloads a local brief; connect verified agency contact details before enabling external submissions. Portfolio items are illustrative concepts.
